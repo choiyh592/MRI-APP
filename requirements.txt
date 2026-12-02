@@ -1,0 +1,3 @@
+antspyx>=0.6.3
+numpy
+matplotlib  # run_example.py QC figure only
