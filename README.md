@@ -1,3 +1,4 @@
+![MRI-APP pipeline](docs/pipeline.png)
 <div align="center">
 
 # 🧠 MRI-APP
@@ -14,13 +15,6 @@
 </div>
 
 ---
-
-## Pipeline
-
-![MRI-APP pipeline](docs/pipeline.png)
-
-> 정합(SyN registration)은 **한 번만 계산**해서 두 곳에 재사용합니다.
-> 역방향 변환은 ② Skull Stripping의 뇌 마스크 생성에, 정방향 변환은 ④ Spatial Standardization에 씁니다.
 
 ## Overview
 
