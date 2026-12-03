@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""T1w MRI preprocessing: N4 bias correction -> skull stripping -> intensity normalization -> MNI152 standardization.
+"""MRI-APP (MRI Automatic Preprocessing Pipeline) — T1w: N4 bias correction -> skull stripping -> intensity normalization -> MNI152 standardization.
 
 Usage: python mri_preprocess.py sub-01_T1w.nii.gz -o output/ [--norm zscore|minmax]
 """
