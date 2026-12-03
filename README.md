@@ -15,6 +15,13 @@
 
 ---
 
+## Pipeline
+
+![MRI-APP pipeline](docs/pipeline.png)
+
+> 정합(SyN registration)은 **한 번만 계산**해서 두 곳에 재사용합니다.
+> 역방향 변환은 ② Skull Stripping의 뇌 마스크 생성에, 정방향 변환은 ④ Spatial Standardization에 씁니다.
+
 ## Overview
 
 MRI는 촬영 장비, 프로토콜, 기관에 따라 밝기 분포, 해상도, 방향, 시야(FOV)가 제각각입니다. 이 차이를 그대로 모델에 넣으면 모델이 뇌의 해부학적 특징 대신 **장비 차이를 학습**하게 됩니다.
@@ -27,13 +34,6 @@ MRI는 촬영 장비, 프로토콜, 기관에 따라 밝기 분포, 해상도, �
 - ✅ **MNI152 표준 공간** 정렬 (1 mm 등방성, `193 × 229 × 193`)
 
 이렇게 나온 볼륨은 모든 피험자가 같은 격자와 같은 밝기 척도를 공유하므로, 별도 가공 없이 3D CNN과 ViT 학습에 바로 쓸 수 있습니다.
-
-## Pipeline
-
-![MRI-APP pipeline](docs/pipeline.png)
-
-> 정합(SyN registration)은 **한 번만 계산**해서 두 곳에 재사용합니다.
-> 역방향 변환은 ② Skull Stripping의 뇌 마스크 생성에, 정방향 변환은 ④ Spatial Standardization에 씁니다.
 
 ## Processing Steps
 
